@@ -1,0 +1,16 @@
+# Render Blueprint: MoMo City as a free static site (served from Render's CDN, never spins down).
+# Render dashboard -> New -> Blueprint -> pick this repository.
+services:
+  - type: web
+    runtime: static
+    name: momo-city
+    buildCommand: echo "No build step - the game is plain HTML"
+    staticPublishPath: ./public
+    headers:
+      # always fetch the newest game page, so a fix pushed on event day reaches every phone on reload
+      - path: /*.html
+        name: Cache-Control
+        value: no-cache
+      - path: /
+        name: Cache-Control
+        value: no-cache

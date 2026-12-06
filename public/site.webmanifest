@@ -1,0 +1,23 @@
+{
+  "name": "MoMo City · Đội Core Service",
+  "short_name": "MoMo City",
+  "lang": "vi",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffe3c2",
+  "theme_color": "#ffe3c2",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
