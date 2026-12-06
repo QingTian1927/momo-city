@@ -37,7 +37,6 @@ Cuối mỗi ván có **một câu hỏi trắc nghiệm** (bốc ngẫu nhiên,
 ├── scripts/
 │   └── build_offline.py          ← tạo lại bản offline từ index.html
 ├── render.yaml                   ← cấu hình deploy Render (Blueprint)
-├── THIRD_PARTY_NOTICES.md        ← thư viện, phông chữ, nguồn tham khảo
 └── README.md
 ```
 
