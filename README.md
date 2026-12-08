@@ -1,6 +1,6 @@
 # MoMo City · Đội Core Service
 
-Game 3D low-poly chơi trên điện thoại, làm cho gian hàng của đội **Core Service** tại **Techday**. Mỗi lượt chơi dài 2 phút 15 giây. Người chơi tìm hiểu ba mảng việc của đội qua ba chương; ai đạt hạng A ở chương được bốc thì nhận quà tại trạm.
+Game 3D low-poly chơi trên điện thoại, làm cho gian hàng của đội **Core Service** tại **MoMo TechDay 2026**. Mỗi lượt chơi dài 2 phút 15 giây. Người chơi tìm hiểu ba mảng việc của đội qua ba chương; ai đạt hạng A ở chương được bốc thì nhận quà tại trạm.
 
 Toàn bộ game nằm trong **một file HTML**, không cần server, không có bước build, không thu thập dữ liệu.
 
@@ -37,6 +37,7 @@ Cuối mỗi ván có **một câu hỏi trắc nghiệm** (bốc ngẫu nhiên,
 ├── scripts/
 │   └── build_offline.py          ← tạo lại bản offline từ index.html
 ├── render.yaml                   ← cấu hình deploy Render (Blueprint)
+├── THIRD_PARTY_NOTICES.md        ← thư viện, phông chữ, nguồn tham khảo
 └── README.md
 ```
 
@@ -129,6 +130,20 @@ Các thông số nằm trong `public/index.html` (nhớ chạy lại script offl
 
 ---
 
+## Nhận diện TechDay '26
+
+Theo *TECHDAY '26 Guideline & Asset Toolkit*:
+
+- **Logo MoMo × TechDay '26** ở góc trên bên trái màn bắt đầu và màn giới thiệu.
+- **Khối tên + tagline** *Imagine The Future Workspace · Human centered ✦ AI powered*: cạnh logo ở đầu màn bắt đầu, và ở chân màn kết quả kèm biểu tượng AI Keycaps (bản phẳng). Cả hai dẫn về **techday.momo.vn**.
+- **Màn Giới thiệu** dành cho TechDay: Tech Contest · TechDay · MoMo Talent 2027 và link techday.momo.vn. Thông tin tác giả nằm sau nút (i) nhỏ ở góc trên.
+- **Màu giao diện:** Pink+1 `#f95396` (nút chính, khung nhận quà, điểm nhấn), MoMo Pink `#a50064` (chỉ cho chữ nhỏ trên nền sáng), Blue `#3f8fed`, Cyan `#32beff`. Thế giới 3D giữ màu riêng.
+- **Không dùng dải chuyển màu (gradient) trong giao diện.** Ngoại lệ duy nhất: nút xác nhận phát quà, với gradient rất nhẹ.
+- **Phông chữ:** bộ nhận diện dùng MoMo Trust Display / MoMo Trust Sans (phông riêng của MoMo). Game tạm dùng Lexend; có webfont MoMo Trust thì thay trong thẻ `<link>` phông và thuộc tính `font` của `body`.
+- Gửi **BMC QC** duyệt trước khi chia sẻ link công khai.
+
+---
+
 ## Dữ liệu và quyền riêng tư
 
 - Game **không gửi dữ liệu về đâu cả**. Không có tài khoản, không có analytics.
@@ -145,7 +160,7 @@ Các thông số nằm trong `public/index.html` (nhớ chạy lại script offl
 
 ---
 
-## Checklist trước ngày Techday
+## Checklist trước ngày TechDay
 
 - [ ] `RANDOM_DRAW = true` trong bản đã deploy.
 - [ ] Mở link trên vài điện thoại thật (ít nhất một iPhone và một Android), chơi hết một ván mỗi chương.
